@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Agent run artifacts (temp working dirs)
+agent_team_*/
+PLAN.md
+feature.py
+test_feature.py
+.pytest_cache/
